@@ -333,6 +333,7 @@ struct GymGalleryView: View {
                 RoundedRectangle(cornerRadius: 20)
                     .stroke(isSelected ? themeManager.accentColor : Color.white.opacity(0.08), lineWidth: isSelected ? 2 : 1)
             )
+            .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
     }
