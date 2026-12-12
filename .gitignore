@@ -3,6 +3,7 @@ backup/
 
 # Build artifacts and derived data
 build/
+*.ipa
 *.xcodeproj/
 *.xcworkspace/
 .DS_Store

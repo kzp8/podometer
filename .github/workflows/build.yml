@@ -1,8 +1,6 @@
-name: Build AuraSteps IPA for TrollStore
+name: Build AuraSteps IPA (Manual Backup)
 
 on:
-  push:
-    branches: [ main, master ]
   workflow_dispatch:
 
 jobs:
