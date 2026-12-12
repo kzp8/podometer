@@ -3,17 +3,7 @@
     "linear-gradient": [
       "extended-srgb:0.93,0.61,0.39,1.0",
       "extended-srgb:0.41,0.74,0.96,1.0"
-    ],
-    "orientation": {
-      "start": {
-        "x": 0.0,
-        "y": 0.15
-      },
-      "stop": {
-        "x": 1.0,
-        "y": 0.85
-      }
-    }
+    ]
   },
   "fill-specializations": [
     {
@@ -22,17 +12,7 @@
         "linear-gradient": [
           "extended-srgb:0.35,0.20,0.14,1.0",
           "extended-srgb:0.12,0.24,0.36,1.0"
-        ],
-        "orientation": {
-          "start": {
-            "x": 0.0,
-            "y": 0.15
-          },
-          "stop": {
-            "x": 1.0,
-            "y": 0.85
-          }
-        }
+        ]
       }
     }
   ],
@@ -41,8 +21,8 @@
       "layers": [
         {
           "glass": true,
-          "image-name": "foreground.png",
-          "name": "AuraStepsMark"
+          "image-name": "4-accent.svg",
+          "name": "Accent"
         }
       ],
       "lighting": "individual",
@@ -53,8 +33,66 @@
       "specular": true,
       "translucency": {
         "enabled": true,
-        "value": 0.12
+        "value": 0.16
       }
+    },
+    {
+      "layers": [
+        {
+          "glass": true,
+          "image-name": "3-foreground.svg",
+          "name": "Foreground"
+        }
+      ],
+      "lighting": "individual",
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.58
+      },
+      "specular": true,
+      "translucency": {
+        "enabled": true,
+        "value": 0.22
+      }
+    },
+    {
+      "layers": [
+        {
+          "glass": true,
+          "image-name": "2-midground.svg",
+          "name": "Midground"
+        }
+      ],
+      "lighting": "individual",
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.34
+      },
+      "specular": true,
+      "translucency": {
+        "enabled": true,
+        "value": 0.38
+      }
+    },
+    {
+      "layers": [
+        {
+          "glass": false,
+          "hidden-specializations": [
+            {
+              "appearance": "dark",
+              "value": true
+            },
+            {
+              "appearance": "tinted",
+              "value": true
+            }
+          ],
+          "image-name": "1-background.svg",
+          "name": "Background"
+        }
+      ],
+      "lighting": "combined"
     }
   ],
   "supported-platforms": {
